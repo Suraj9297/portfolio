@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
   <span style="color: var(--primary);">education</span>    - Display academic background & CGPA
   <span style="color: var(--primary);">certs</span>        - List verified certificates
   <span style="color: var(--primary);">contact</span>      - Get email, phone, and social handles
-  <span style="color: var(--primary);">resume</span>       - Open printable CV modal
+  <span style="color: var(--primary);">cv</span> / <span style="color: var(--primary);">resume</span>  - Download official CV (PDF)
   <span style="color: var(--primary);">theme</span>        - Toggle between Dark / Light theme
   <span style="color: var(--primary);">clear</span>        - Clear terminal screen
   <span style="color: var(--primary);">whoami</span>       - Display visitor identity
@@ -72,8 +72,13 @@ document.addEventListener('DOMContentLoaded', () => {
     `,
 
     resume: () => {
-      window.openResumeModal();
-      return `Opening Resume viewer...`;
+      window.downloadOfficialCV();
+      return `<span style="color: var(--accent-emerald);">✓ Initialized download for Suraj_Kumar_Tiwary_CV.pdf</span>`;
+    },
+
+    cv: () => {
+      window.downloadOfficialCV();
+      return `<span style="color: var(--accent-emerald);">✓ Initialized download for Suraj_Kumar_Tiwary_CV.pdf</span>`;
     },
 
     theme: () => {

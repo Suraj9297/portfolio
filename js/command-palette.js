@@ -12,12 +12,12 @@ document.addEventListener('DOMContentLoaded', () => {
   if (!paletteModal || !paletteInput || !paletteResults) return;
 
   const commands = [
+    { id: 'act-resume', title: 'Download Official CV (PDF)', category: 'Resume', icon: 'fas fa-file-pdf', action: () => window.downloadOfficialCV() },
     { id: 'nav-projects', title: 'Go to Projects Lab', category: 'Navigation', icon: 'fas fa-flask', action: () => scrollToId('projects') },
     { id: 'nav-skills', title: 'Go to Skill Radar', category: 'Navigation', icon: 'fas fa-layer-group', action: () => scrollToId('skills') },
     { id: 'nav-timeline', title: 'Go to Roadmap & Timeline', category: 'Navigation', icon: 'fas fa-code-branch', action: () => scrollToId('timeline') },
-    { id: 'nav-academics', title: 'Go to Education & Certs', category: 'Navigation', icon: 'fas fa-graduation-cap', action: () => scrollToId('education') },
+    { id: 'nav-academics', title: 'Go to Education & Certs', category: 'Navigation', icon: 'fas fa-graduation-cap', action: () => scrollToId('academics') },
     { id: 'nav-terminal', title: 'Go to Developer Terminal', category: 'Navigation', icon: 'fas fa-terminal', action: () => scrollToId('terminal') },
-    { id: 'act-resume', title: 'View / Print Resume (CV)', category: 'Actions', icon: 'fas fa-file-alt', action: () => window.openResumeModal() },
     { id: 'act-theme', title: 'Toggle Light / Dark Mode', category: 'Actions', icon: 'fas fa-adjust', action: () => window.toggleTheme() },
     { id: 'act-email', title: 'Copy Email Address', category: 'Contact', icon: 'fas fa-envelope', action: () => window.copyToClipboard('surajtiwari93042@gmail.com', 'Email Address') },
     { id: 'act-phone', title: 'Copy Phone Number', category: 'Contact', icon: 'fas fa-phone', action: () => window.copyToClipboard('+919297559463', 'Phone Number') },
@@ -71,7 +71,6 @@ document.addEventListener('DOMContentLoaded', () => {
       </div>
     `).join('');
 
-    // Click on item
     paletteResults.querySelectorAll('.palette-item').forEach(el => {
       el.addEventListener('click', () => {
         const idx = parseInt(el.getAttribute('data-index'));
@@ -104,7 +103,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Keyboard Shortcuts: Cmd+K / Ctrl+K & Escape
   window.addEventListener('keydown', (e) => {
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
       e.preventDefault();
@@ -118,7 +116,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // Palette Input Search Filter
   paletteInput.addEventListener('input', (e) => {
     const query = e.target.value.toLowerCase().trim();
     if (!query) {
@@ -146,7 +143,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // Click triggers
   paletteTriggers.forEach(btn => btn.addEventListener('click', openPalette));
 
   paletteModal.addEventListener('click', (e) => {

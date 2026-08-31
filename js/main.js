@@ -71,38 +71,25 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   };
 
-  // Resume Modal
-  const resumeModal = document.getElementById('resumeModal');
-  const resumeClose = document.getElementById('resumeModalClose');
-  const openResumeBtns = document.querySelectorAll('.open-resume-btn');
-
-  window.openResumeModal = function () {
-    if (resumeModal) {
-      resumeModal.classList.add('active');
-      document.body.style.overflow = 'hidden';
-    }
+  // Direct Official CV Download Helper
+  window.downloadOfficialCV = function () {
+    const link = document.createElement('a');
+    link.href = 'assets/Suraj_Kumar_Tiwary_CV.pdf';
+    link.download = 'Suraj_Kumar_Tiwary_CV.pdf';
+    link.target = '_blank';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    showToast('Downloading official CV PDF...');
   };
 
-  openResumeBtns.forEach(b => b.addEventListener('click', (e) => {
-    e.preventDefault();
-    window.openResumeModal();
-  }));
-
-  if (resumeClose) {
-    resumeClose.addEventListener('click', () => {
-      resumeModal.classList.remove('active');
-      document.body.style.overflow = '';
+  const downloadCvBtns = document.querySelectorAll('.download-cv-btn');
+  downloadCvBtns.forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.downloadOfficialCV();
     });
-  }
-
-  if (resumeModal) {
-    resumeModal.addEventListener('click', (e) => {
-      if (e.target === resumeModal) {
-        resumeModal.classList.remove('active');
-        document.body.style.overflow = '';
-      }
-    });
-  }
+  });
 
   // Scroll Reveal Observer
   const revealElements = document.querySelectorAll('.reveal-on-scroll');

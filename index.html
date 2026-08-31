@@ -45,9 +45,10 @@
           <i class="fas fa-moon" id="themeIcon"></i>
         </button>
 
-        <button class="btn btn-primary btn-sm open-resume-btn" style="padding: 6px 14px; font-size: 0.72rem;">
-          <i class="fas fa-file-alt"></i> CV
-        </button>
+        <!-- Direct Official CV Download Link -->
+        <a href="assets/Suraj_Kumar_Tiwary_CV.pdf" download="Suraj_Kumar_Tiwary_CV.pdf" target="_blank" class="btn btn-primary btn-sm" style="padding: 6px 14px; font-size: 0.72rem; text-decoration: none;">
+          <i class="fas fa-download"></i> DOWNLOAD CV
+        </a>
 
         <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation">
           <span></span>
@@ -64,9 +65,9 @@
       <a href="#timeline" class="mobile-nav-link">Roadmap & Timeline</a>
       <a href="#academics" class="mobile-nav-link">Academics & Certs</a>
       <a href="#terminal" class="mobile-nav-link">Developer Terminal</a>
-      <button class="btn btn-primary btn-sm open-palette-btn" style="width: 100%; margin-top: 6px;">
-        <i class="fas fa-search"></i> Command Palette (Ctrl+K)
-      </button>
+      <a href="assets/Suraj_Kumar_Tiwary_CV.pdf" download="Suraj_Kumar_Tiwary_CV.pdf" target="_blank" class="btn btn-primary btn-sm" style="width: 100%; margin-top: 6px; text-decoration: none;">
+        <i class="fas fa-download"></i> Download Official CV (PDF)
+      </a>
     </div>
   </div>
 
@@ -80,61 +81,93 @@
     </div>
 
     <div class="container">
-      <div class="hero-content reveal-on-scroll">
+      <div class="hero-grid-layout">
         
-        <!-- Developer System HUD Bar -->
-        <div class="dev-hud-bar">
-          <div class="hud-item">
-            <span class="status-dot"></span>
-            <span style="color: var(--accent-emerald); font-weight: 700;">SYSTEM ONLINE</span>
+        <!-- Left: Hero Headline & Actions -->
+        <div class="hero-content reveal-on-scroll">
+          
+          <!-- Developer System HUD Bar -->
+          <div class="dev-hud-bar">
+            <div class="hud-item">
+              <span class="status-dot"></span>
+              <span style="color: var(--accent-emerald); font-weight: 700;">SYSTEM ONLINE</span>
+            </div>
+            <div class="hud-item">
+              <i class="fas fa-microchip" style="color: var(--primary);"></i>
+              <span>LATENCY: 14ms</span>
+            </div>
+            <div class="hud-item">
+              <i class="fas fa-layer-group" style="color: var(--accent-cyan);"></i>
+              <span>CORE: PYTHON & TS</span>
+            </div>
+            <div class="hud-item">
+              <i class="fas fa-eye" style="color: var(--accent-amber);"></i>
+              <span>OPENCV / MEDIAPIPE</span>
+            </div>
           </div>
-          <div class="hud-item">
-            <i class="fas fa-microchip" style="color: var(--primary);"></i>
-            <span>LATENCY: 14ms</span>
+
+          <h1 class="hero-title">
+            Engineering Intelligent <span class="gradient-text">Vision Systems</span> & Cloud Backends.
+          </h1>
+
+          <div class="hero-subtitle">
+            <i class="fas fa-chevron-right" style="color: var(--accent-cyan); font-size: 0.85rem;"></i>
+            <span>Suraj Kumar Tiwary � Full Stack Developer & AI / CV Engineer</span>
           </div>
-          <div class="hud-item">
-            <i class="fas fa-layer-group" style="color: var(--accent-cyan);"></i>
-            <span>CORE: PYTHON & TS</span>
+
+          <p class="hero-description">
+            Specializing in scalable distributed file systems, real-time WebSocket pipelines, and automated computer vision algorithms with high-performance type-safety.
+          </p>
+
+          <div class="hero-actions">
+            <!-- Direct Download Official CV Button -->
+            <a href="assets/Suraj_Kumar_Tiwary_CV.pdf" download="Suraj_Kumar_Tiwary_CV.pdf" target="_blank" class="btn btn-primary" style="text-decoration: none;">
+              <i class="fas fa-download"></i> DOWNLOAD CV (PDF)
+            </a>
+            <a href="#terminal" class="btn btn-secondary">
+              <i class="fas fa-paper-plane"></i> HIRE SURAJ
+            </a>
+            <a href="#projects" class="btn btn-secondary">
+              <i class="fas fa-flask"></i> PROJECTS LAB
+            </a>
           </div>
-          <div class="hud-item">
-            <i class="fas fa-eye" style="color: var(--accent-amber);"></i>
-            <span>OPENCV / MEDIAPIPE</span>
+
+          <div class="hero-quick-chips">
+            <span class="tech-chip"><i class="fab fa-python" style="color: #38bdf8;"></i> Python 3</span>
+            <span class="tech-chip"><i class="fab fa-node-js" style="color: #4ade80;"></i> Node.js & TS</span>
+            <span class="tech-chip"><i class="fas fa-eye" style="color: #f43f5e;"></i> OpenCV</span>
+            <span class="tech-chip"><i class="fas fa-database" style="color: #818cf8;"></i> PostgreSQL & Prisma</span>
+            <span class="tech-chip"><i class="fas fa-bolt" style="color: #fbbf24;"></i> Socket.IO</span>
+            <span class="tech-chip"><i class="fas fa-brain" style="color: #c084fc;"></i> DSA / LeetCode</span>
           </div>
         </div>
 
-        <h1 class="hero-title">
-          Engineering Intelligent <span class="gradient-text">Vision Systems</span> & Cloud Backends.
-        </h1>
+        <!-- Right: Prominent Hero Portrait Frame -->
+        <div class="hero-portrait-card reveal-on-scroll">
+          <div class="portrait-frame">
+            <div class="portrait-img-inner">
+              <img src="images/suraj-profile.png" alt="Suraj Kumar Tiwary Portrait" />
+              
+              <!-- Status Pill Top -->
+              <div class="portrait-badge-top">
+                <span class="status-dot"></span>
+                <span>Available for Roles</span>
+              </div>
 
-        <div class="hero-subtitle">
-          <i class="fas fa-chevron-right" style="color: var(--accent-cyan); font-size: 0.85rem;"></i>
-          <span>Suraj Kumar Tiwary � Full Stack Developer & AI / CV Engineer</span>
+              <!-- Info Bar Bottom -->
+              <div class="portrait-badge-bottom">
+                <div>
+                  <div class="portrait-badge-title">Suraj Kumar Tiwary</div>
+                  <div class="portrait-badge-sub">Full Stack & AI Specialist</div>
+                </div>
+                <a href="assets/Suraj_Kumar_Tiwary_CV.pdf" download="Suraj_Kumar_Tiwary_CV.pdf" target="_blank" class="btn btn-primary btn-sm" style="padding: 5px 10px; font-size: 0.68rem; text-decoration: none;" title="Download CV">
+                  <i class="fas fa-download"></i> CV
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
 
-        <p class="hero-description">
-          Specializing in scalable distributed file systems, real-time WebSocket pipelines, and automated computer vision algorithms with high-performance type-safety.
-        </p>
-
-        <div class="hero-actions">
-          <a href="#terminal" class="btn btn-primary">
-            <i class="fas fa-paper-plane"></i> HIRE SURAJ
-          </a>
-          <a href="#projects" class="btn btn-secondary">
-            <i class="fas fa-flask"></i> EXPLORE PROJECT LAB
-          </a>
-          <button class="btn btn-secondary open-palette-btn">
-            <i class="fas fa-terminal"></i> CMD PALETTE
-          </button>
-        </div>
-
-        <div class="hero-quick-chips">
-          <span class="tech-chip"><i class="fab fa-python" style="color: #38bdf8;"></i> Python 3</span>
-          <span class="tech-chip"><i class="fab fa-node-js" style="color: #4ade80;"></i> Node.js & TS</span>
-          <span class="tech-chip"><i class="fas fa-eye" style="color: #f43f5e;"></i> OpenCV</span>
-          <span class="tech-chip"><i class="fas fa-database" style="color: #818cf8;"></i> PostgreSQL & Prisma</span>
-          <span class="tech-chip"><i class="fas fa-bolt" style="color: #fbbf24;"></i> Socket.IO</span>
-          <span class="tech-chip"><i class="fas fa-brain" style="color: #c084fc;"></i> DSA / LeetCode</span>
-        </div>
       </div>
     </div>
   </section>
@@ -718,13 +751,13 @@
             </div>
             <div class="term-line term-response">
               <span style="color: var(--accent-cyan);">Welcome to Suraj Kumar Tiwary's Interactive Terminal.</span><br/>
-              Type any command: <span style="color: var(--primary); font-weight: 700;">skills</span>, <span style="color: var(--primary); font-weight: 700;">projects</span>, <span style="color: var(--primary); font-weight: 700;">education</span>, <span style="color: var(--primary); font-weight: 700;">certs</span>, <span style="color: var(--primary); font-weight: 700;">contact</span>, <span style="color: var(--primary); font-weight: 700;">resume</span>, <span style="color: var(--primary); font-weight: 700;">theme</span>, <span style="color: var(--primary); font-weight: 700;">clear</span>
+              Type any command: <span style="color: var(--primary); font-weight: 700;">skills</span>, <span style="color: var(--primary); font-weight: 700;">projects</span>, <span style="color: var(--primary); font-weight: 700;">education</span>, <span style="color: var(--primary); font-weight: 700;">certs</span>, <span style="color: var(--primary); font-weight: 700;">contact</span>, <span style="color: var(--primary); font-weight: 700;">cv</span>, <span style="color: var(--primary); font-weight: 700;">theme</span>, <span style="color: var(--primary); font-weight: 700;">clear</span>
             </div>
           </div>
 
           <form class="term-input-form" id="termForm">
             <span class="term-prompt">suraj@portfolio:~$</span>
-            <input type="text" class="term-input-field" id="termInput" placeholder="Type command here (e.g. skills, contact)..." autocomplete="off" />
+            <input type="text" class="term-input-field" id="termInput" placeholder="Type command here (e.g. cv, skills, contact)..." autocomplete="off" />
           </form>
         </div>
 
@@ -791,9 +824,9 @@
             <button class="btn btn-primary" onclick="window.location.href='mailto:surajtiwari93042@gmail.com'" style="flex: 1;">
               <i class="fas fa-paper-plane"></i> Send Email
             </button>
-            <button class="btn btn-secondary open-resume-btn">
-              <i class="fas fa-download"></i> CV
-            </button>
+            <a href="assets/Suraj_Kumar_Tiwary_CV.pdf" download="Suraj_Kumar_Tiwary_CV.pdf" target="_blank" class="btn btn-secondary" style="text-decoration: none;">
+              <i class="fas fa-download"></i> CV (PDF)
+            </a>
           </div>
         </div>
 
@@ -803,7 +836,7 @@
 
   <!-- Footer -->
   <footer class="site-footer">
-    <div class="container" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: gap; gap: 16px;">
+    <div class="container" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px;">
       <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; color: var(--text-secondary);">
         <span class="brand-badge">SURAJ</span> &copy; 2026 Suraj Kumar Tiwary. All rights reserved.
       </div>
@@ -824,54 +857,6 @@
       </div>
       <div class="cmd-results-list" id="commandPaletteResults">
         <!-- Injected via JavaScript -->
-      </div>
-    </div>
-  </div>
-
-  <!-- Resume Viewer Modal -->
-  <div class="cmd-palette-backdrop" id="resumeModal" style="padding-top: 5vh;">
-    <div class="cmd-palette-box" style="max-width: 780px; max-height: 90vh; overflow-y: auto; padding: 28px;">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
-        <div>
-          <h2 style="font-size: 1.6rem; font-weight: 700; color: var(--text-primary);">Curriculum Vitae</h2>
-          <p style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--primary);">Suraj Kumar Tiwary � Full Stack & Computer Vision Engineer</p>
-        </div>
-        <div style="display: flex; gap: 10px;">
-          <button class="btn btn-primary btn-sm" onclick="window.print()"><i class="fas fa-print"></i> Print</button>
-          <button class="btn btn-secondary btn-sm" id="resumeModalClose"><i class="fas fa-times"></i></button>
-        </div>
-      </div>
-
-      <div style="border: 1px solid var(--card-border); border-radius: 14px; padding: 20px; background: var(--bg-secondary); font-size: 0.88rem; line-height: 1.6;">
-        <div style="border-bottom: 1px solid var(--card-border); padding-bottom: 12px; margin-bottom: 14px;">
-          <h3 style="font-size: 1.3rem; font-weight: 700; color: var(--text-primary);">SURAJ KUMAR TIWARY</h3>
-          <p style="color: var(--text-secondary); font-family: 'JetBrains Mono', monospace; font-size: 0.78rem;">
-            Email: surajtiwari93042@gmail.com | Phone: +91 9297559463<br/>
-            LinkedIn: linkedin.com/in/surajtiwary | GitHub: github.com/Suraj9297
-          </p>
-        </div>
-
-        <h4 style="font-family: 'JetBrains Mono', monospace; font-size: 0.82rem; text-transform: uppercase; color: var(--primary); margin-bottom: 6px;">Technical Skills</h4>
-        <p style="margin-bottom: 14px; color: var(--text-secondary);">
-          <strong>Languages:</strong> Python, JavaScript, TypeScript, C, C++<br/>
-          <strong>Technologies:</strong> Node.js, Express.js, Socket.IO, REST APIs, OpenCV, MediaPipe, Prisma, HTML, CSS<br/>
-          <strong>Databases & Tools:</strong> PostgreSQL, MongoDB Atlas, SQLite, Git, GitHub, VS Code, Figma, Pygame, Multer
-        </p>
-
-        <h4 style="font-family: 'JetBrains Mono', monospace; font-size: 0.82rem; text-transform: uppercase; color: var(--primary); margin-bottom: 6px;">Featured Projects</h4>
-        <div style="margin-bottom: 14px;">
-          <p><strong>Vision Attend</strong> (Aug 2026) | <em>Python, OpenCV, Face Recognition, SQLite, JS</em><br/>Face-recognition classroom attendance platform with student & teacher workflows.</p>
-          <p><strong>Distributed File Storage</strong> (July 2026) | <em>Node.js, Express, TypeScript, PostgreSQL, Prisma</em><br/>Cloud-grade hierarchical folder structure and secure file handling pipeline.</p>
-          <p><strong>Real-Time Chatting Web App</strong> (Mar 2026) | <em>Socket.IO, Express, MongoDB Atlas</em><br/>Bidirectional instant messaging with persistent rooms and image uploads.</p>
-          <p><strong>Gesture Puzzle Solver</strong> (Nov 2025) | <em>Python, OpenCV, MediaPipe, Pygame</em><br/>Interactive camera game using hand landmark tracking for pinch-to-capture interactions.</p>
-        </div>
-
-        <h4 style="font-family: 'JetBrains Mono', monospace; font-size: 0.82rem; text-transform: uppercase; color: var(--primary); margin-bottom: 6px;">Education</h4>
-        <p style="color: var(--text-secondary);">
-          <strong>Lovely Professional University:</strong> B.Tech Computer Science (CGPA: 7.6, Aug 2025 - Present)<br/>
-          <strong>MK Inter College:</strong> Higher Secondary (79%, May 2023 - Mar 2024)<br/>
-          <strong>MK DAV Public School:</strong> Secondary (89%, Jun 2021 - Mar 2022)
-        </p>
       </div>
     </div>
   </div>
