@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suraj Kumar Tiwary | Full Stack Developer & AI / Computer Vision Engineer</title>
+  <meta name="description" content="Portfolio of Suraj Kumar Tiwary - Full Stack Developer, Computer Vision Specialist, and Distributed Systems Builder." />
+  <meta name="author" content="Suraj Kumar Tiwary" />
+  <meta name="keywords" content="Suraj Kumar Tiwary, Full Stack Developer, Computer Vision, TypeScript, Python, OpenCV, Node.js, Portfolio" />
+
+  <!-- Font Awesome & Google Fonts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+
+  <!-- Floating Frosted Glass Navbar -->
+  <div class="navbar-wrapper">
+    <nav class="navbar">
+      <a href="#" class="navbar-brand">
+        <span class="brand-badge">DEV</span>
+        SURAJ.DEV
+      </a>
+
+      <div class="navbar-links">
+        <a href="#projects" class="nav-link">PROJECT LAB</a>
+        <a href="#skills" class="nav-link">SKILL RADAR</a>
+        <a href="#timeline" class="nav-link">ROADMAP</a>
+        <a href="#academics" class="nav-link">ACADEMICS</a>
+        <a href="#terminal" class="nav-link">TERMINAL</a>
+      </div>
+
+      <div class="navbar-actions">
+        <!-- Cmd+K Command Palette Trigger Button -->
+        <button class="cmd-palette-btn open-palette-btn" title="Open Command Palette (Cmd + K)">
+          <i class="fas fa-terminal"></i>
+          <span>Search</span>
+          <kbd class="cmd-kbd">Ctrl+K</kbd>
+        </button>
+
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Light and Dark mode">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+
+        <button class="btn btn-primary btn-sm open-resume-btn" style="padding: 6px 14px; font-size: 0.72rem;">
+          <i class="fas fa-file-alt"></i> CV
+        </button>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Dropdown -->
+    <div class="mobile-nav-dropdown" id="mobileNavDropdown">
+      <a href="#projects" class="mobile-nav-link">Project Lab</a>
+      <a href="#skills" class="mobile-nav-link">Skill Radar</a>
+      <a href="#timeline" class="mobile-nav-link">Roadmap & Timeline</a>
+      <a href="#academics" class="mobile-nav-link">Academics & Certs</a>
+      <a href="#terminal" class="mobile-nav-link">Developer Terminal</a>
+      <button class="btn btn-primary btn-sm open-palette-btn" style="width: 100%; margin-top: 6px;">
+        <i class="fas fa-search"></i> Command Palette (Ctrl+K)
+      </button>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <div class="neural-grid-bg"></div>
+
+    <!-- Gravitational Neural Canvas -->
+    <div class="hero-canvas-wrapper">
+      <canvas id="neuralCanvas"></canvas>
+    </div>
+
+    <div class="container">
+      <div class="hero-content reveal-on-scroll">
+        
+        <!-- Developer System HUD Bar -->
+        <div class="dev-hud-bar">
+          <div class="hud-item">
+            <span class="status-dot"></span>
+            <span style="color: var(--accent-emerald); font-weight: 700;">SYSTEM ONLINE</span>
+          </div>
+          <div class="hud-item">
+            <i class="fas fa-microchip" style="color: var(--primary);"></i>
+            <span>LATENCY: 14ms</span>
+          </div>
+          <div class="hud-item">
+            <i class="fas fa-layer-group" style="color: var(--accent-cyan);"></i>
+            <span>CORE: PYTHON & TS</span>
+          </div>
+          <div class="hud-item">
+            <i class="fas fa-eye" style="color: var(--accent-amber);"></i>
+            <span>OPENCV / MEDIAPIPE</span>
+          </div>
+        </div>
+
+        <h1 class="hero-title">
+          Engineering Intelligent <span class="gradient-text">Vision Systems</span> & Cloud Backends.
+        </h1>
+
+        <div class="hero-subtitle">
+          <i class="fas fa-chevron-right" style="color: var(--accent-cyan); font-size: 0.85rem;"></i>
+          <span>Suraj Kumar Tiwary � Full Stack Developer & AI / CV Engineer</span>
+        </div>
+
+        <p class="hero-description">
+          Specializing in scalable distributed file systems, real-time WebSocket pipelines, and automated computer vision algorithms with high-performance type-safety.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#terminal" class="btn btn-primary">
+            <i class="fas fa-paper-plane"></i> HIRE SURAJ
+          </a>
+          <a href="#projects" class="btn btn-secondary">
+            <i class="fas fa-flask"></i> EXPLORE PROJECT LAB
+          </a>
+          <button class="btn btn-secondary open-palette-btn">
+            <i class="fas fa-terminal"></i> CMD PALETTE
+          </button>
+        </div>
+
+        <div class="hero-quick-chips">
+          <span class="tech-chip"><i class="fab fa-python" style="color: #38bdf8;"></i> Python 3</span>
+          <span class="tech-chip"><i class="fab fa-node-js" style="color: #4ade80;"></i> Node.js & TS</span>
+          <span class="tech-chip"><i class="fas fa-eye" style="color: #f43f5e;"></i> OpenCV</span>
+          <span class="tech-chip"><i class="fas fa-database" style="color: #818cf8;"></i> PostgreSQL & Prisma</span>
+          <span class="tech-chip"><i class="fas fa-bolt" style="color: #fbbf24;"></i> Socket.IO</span>
+          <span class="tech-chip"><i class="fas fa-brain" style="color: #c084fc;"></i> DSA / LeetCode</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Project Lab Section -->
+  <section class="projects-lab-section" id="projects">
+    <div class="container">
+      <div class="section-header reveal-on-scroll">
+        <div class="section-pill">
+          <span class="pulse-indicator"></span>
+          INTERACTIVE ENGINEERING LAB
+        </div>
+        <h2 class="section-title">
+          Production Systems with <span class="gradient-text">Live In-Browser Demos.</span>
+        </h2>
+        <p class="section-desc">
+          Switch between system architecture details and live interactive simulators to test each project directly in your browser.
+        </p>
+      </div>
+
+      <div class="project-lab-grid reveal-on-scroll">
+
+        <!-- 1. Vision Attend -->
+        <div class="project-lab-card">
+          <div>
+            <div class="card-top-bar">
+              <span class="project-badge-pill">Computer Vision � AI</span>
+              <div class="project-tab-switcher">
+                <button class="project-tab-btn active" data-tab="overview">Overview</button>
+                <button class="project-tab-btn" data-tab="simulator"><i class="fas fa-play" style="font-size: 0.6rem;"></i> Live Sim</button>
+              </div>
+            </div>
+
+            <h3 class="project-title">Vision Attend</h3>
+            <div class="project-tagline">Automated Face-Recognition Classroom Attendance Platform</div>
+
+            <!-- Tab 1: Overview -->
+            <div class="project-tab-content" data-tab-content="overview">
+              <p class="project-desc-text">
+                An automated attendance platform with facial landmark tracking, dedicated student-teacher dashboards, and role-based classroom joining protocols.
+              </p>
+              <div class="project-architecture-box">
+                <div class="architecture-title">Architecture Highlights</div>
+                <div class="architecture-item"><i class="fas fa-check" style="color: var(--accent-emerald);"></i> 128-dimensional facial embeddings using OpenCV & Dlib.</div>
+                <div class="architecture-item"><i class="fas fa-check" style="color: var(--accent-emerald);"></i> SQLite persistent transaction engine with session analytics.</div>
+                <div class="architecture-item"><i class="fas fa-check" style="color: var(--accent-emerald);"></i> Multi-role authentication (Student profiles & Teacher portals).</div>
+              </div>
+            </div>
+
+            <!-- Tab 2: Simulator -->
+            <div class="project-tab-content" data-tab-content="simulator" style="display: none;">
+              <div class="simulator-container">
+                <div class="vision-feed-box">
+                  <canvas id="visionScanCanvas" width="280" height="200"></canvas>
+                  <div class="vision-log-terminal" id="visionScanLog">
+                    > Standby. Click 'Simulate Face Scan' to test recognition model.
+                  </div>
+                </div>
+                <button class="btn btn-primary btn-sm" id="triggerScanBtn" style="margin-top: 10px; width: 100%;">
+                  <i class="fas fa-camera"></i> Simulate Face Scan
+                </button>
+              </div>
+            </div>
+
+            <div class="project-tech-pills">
+              <span class="tech-tag-pill">Python</span>
+              <span class="tech-tag-pill">OpenCV</span>
+              <span class="tech-tag-pill">Face Recognition</span>
+              <span class="tech-tag-pill">SQLite</span>
+              <span class="tech-tag-pill">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="project-actions-row">
+            <a href="https://github.com/Suraj9297" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+              <i class="fab fa-github"></i> Repository
+            </a>
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--text-muted);">Aug 2026</span>
+          </div>
+        </div>
+
+        <!-- 2. Distributed File Storage -->
+        <div class="project-lab-card">
+          <div>
+            <div class="card-top-bar">
+              <span class="project-badge-pill">Distributed Systems</span>
+              <div class="project-tab-switcher">
+                <button class="project-tab-btn active" data-tab="overview">Overview</button>
+                <button class="project-tab-btn" data-tab="simulator"><i class="fas fa-play" style="font-size: 0.6rem;"></i> Live Sim</button>
+              </div>
+            </div>
+
+            <h3 class="project-title">Distributed File Storage</h3>
+            <div class="project-tagline">Cloud-Grade Hierarchical File Organization & Streaming</div>
+
+            <!-- Tab 1: Overview -->
+            <div class="project-tab-content" data-tab-content="overview">
+              <p class="project-desc-text">
+                High-throughput cloud storage engine engineered for chunked uploads, recursive directory trees, and granular user ownership policies.
+              </p>
+              <div class="project-architecture-box">
+                <div class="architecture-title">Architecture Highlights</div>
+                <div class="architecture-item"><i class="fas fa-check" style="color: var(--accent-emerald);"></i> Recursive self-referencing tree model in PostgreSQL with Prisma.</div>
+                <div class="architecture-item"><i class="fas fa-check" style="color: var(--accent-emerald);"></i> Chunked file upload streaming pipeline with MIME validation.</div>
+                <div class="architecture-item"><i class="fas fa-check" style="color: var(--accent-emerald);"></i> Fully type-safe Node.js & TypeScript REST backend.</div>
+              </div>
+            </div>
+
+            <!-- Tab 2: Simulator -->
+            <div class="project-tab-content" data-tab-content="simulator" style="display: none;">
+              <div class="simulator-container">
+                <input type="text" class="tree-search-bar" id="treeSearchInput" placeholder="?? Instant search files..." />
+                <div class="tree-view-wrapper">
+                  <div class="tree-node is-folder expanded"><i class="fas fa-folder-open" style="color: var(--accent-amber);"></i> <span>root/</span></div>
+                  <div style="padding-left: 14px;">
+                    <div class="tree-node is-folder"><i class="fas fa-folder" style="color: var(--accent-amber);"></i> <span>datasets/</span></div>
+                    <div class="tree-node tree-file" data-filename="attendance_log.db"><i class="fas fa-database" style="color: var(--accent-cyan);"></i> <span>attendance_log.db</span></div>
+                    <div class="tree-node tree-file" data-filename="neural_weights.onnx"><i class="fas fa-brain" style="color: var(--primary);"></i> <span>neural_weights.onnx</span></div>
+                    <div class="tree-node tree-file" data-filename="video_stream_01.mp4"><i class="fas fa-file-video" style="color: var(--accent-rose);"></i> <span>video_stream_01.mp4</span></div>
+                    <div class="tree-node tree-file" data-filename="system_schema.prisma"><i class="fas fa-file-code" style="color: #a855f7;"></i> <span>system_schema.prisma</span></div>
+                  </div>
+                </div>
+                <div class="tree-file-meta" id="fileMetaDisplay">
+                  Click any file above to inspect Prisma metadata.
+                </div>
+              </div>
+            </div>
+
+            <div class="project-tech-pills">
+              <span class="tech-tag-pill">Node.js</span>
+              <span class="tech-tag-pill">Express.js</span>
+              <span class="tech-tag-pill">TypeScript</span>
+              <span class="tech-tag-pill">PostgreSQL</span>
+              <span class="tech-tag-pill">Prisma</span>
+            </div>
+          </div>
+
+          <div class="project-actions-row">
+            <a href="https://github.com/Suraj9297" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+              <i class="fab fa-github"></i> Repository
+            </a>
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--text-muted);">Jul 2026</span>
+          </div>
+        </div>
+
+        <!-- 3. Real-Time Chat -->
+        <div class="project-lab-card">
+          <div>
+            <div class="card-top-bar">
+              <span class="project-badge-pill">WebSockets � NoSQL</span>
+              <div class="project-tab-switcher">
+                <button class="project-tab-btn active" data-tab="overview">Overview</button>
+                <button class="project-tab-btn" data-tab="simulator"><i class="fas fa-play" style="font-size: 0.6rem;"></i> Live Sim</button>
+              </div>
+            </div>
+
+            <h3 class="project-title">Real-Time Chat Suite</h3>
+            <div class="project-tagline">Full-Stack Messaging Application with WebSockets</div>
+
+            <!-- Tab 1: Overview -->
+            <div class="project-tab-content" data-tab-content="overview">
+              <p class="project-desc-text">
+                Low-latency instant messaging platform with WhatsApp-style interface, persistent chat history, online state indicators, and media attachments.
+              </p>
+              <div class="project-architecture-box">
+                <div class="architecture-title">Architecture Highlights</div>
+                <div class="architecture-item"><i class="fas fa-check" style="color: var(--accent-emerald);"></i> Bidirectional WebSocket rooms powered by Socket.IO.</div>
+                <div class="architecture-item"><i class="fas fa-check" style="color: var(--accent-emerald);"></i> Delivered & read receipt tracking with optimistic UI updates.</div>
+                <div class="architecture-item"><i class="fas fa-check" style="color: var(--accent-emerald);"></i> MongoDB Atlas optimized schemas with Multer image upload pipeline.</div>
+              </div>
+            </div>
+
+            <!-- Tab 2: Simulator -->
+            <div class="project-tab-content" data-tab-content="simulator" style="display: none;">
+              <div class="simulator-container">
+                <div class="sim-chat-window">
+                  <div class="sim-chat-messages" id="simChatMessages">
+                    <div class="chat-bubble chat-bubble-bot">
+                      Socket.IO stream initialized. Type a message below!
+                    </div>
+                  </div>
+                  <div class="sim-chat-typing" id="simChatTyping">
+                    <i class="fas fa-circle-notch fa-spin"></i> Suraj is typing...
+                  </div>
+                  <div class="sim-chat-input-bar">
+                    <input type="text" class="sim-chat-input" id="simChatInput" placeholder="Type test message..." />
+                    <button class="btn btn-primary btn-sm" id="simChatSendBtn" style="padding: 6px 12px;">
+                      <i class="fas fa-paper-plane"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-tech-pills">
+              <span class="tech-tag-pill">Socket.IO</span>
+              <span class="tech-tag-pill">Node.js</span>
+              <span class="tech-tag-pill">Express.js</span>
+              <span class="tech-tag-pill">MongoDB Atlas</span>
+              <span class="tech-tag-pill">Multer</span>
+            </div>
+          </div>
+
+          <div class="project-actions-row">
+            <a href="https://github.com/Suraj9297" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+              <i class="fab fa-github"></i> Repository
+            </a>
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--text-muted);">Mar 2026</span>
+          </div>
+        </div>
+
+        <!-- 4. Gesture Puzzle Solver -->
+        <div class="project-lab-card">
+          <div>
+            <div class="card-top-bar">
+              <span class="project-badge-pill">CV � Interactive Game</span>
+              <div class="project-tab-switcher">
+                <button class="project-tab-btn active" data-tab="overview">Overview</button>
+                <button class="project-tab-btn" data-tab="simulator"><i class="fas fa-play" style="font-size: 0.6rem;"></i> Live Sim</button>
+              </div>
+            </div>
+
+            <h3 class="project-title">Gesture Puzzle Solver</h3>
+            <div class="project-tagline">MediaPipe Hand-Tracking Camera Game</div>
+
+            <!-- Tab 1: Overview -->
+            <div class="project-tab-content" data-tab-content="overview">
+              <p class="project-desc-text">
+                Interactive camera game tracking real-time hand landmarks to enable finger-based framing, pinch-to-capture image slices, and puzzle piece solving.
+              </p>
+              <div class="project-architecture-box">
+                <div class="architecture-title">Architecture Highlights</div>
+                <div class="architecture-item"><i class="fas fa-check" style="color: var(--accent-emerald);"></i> 21 hand-landmark tracking model using Google MediaPipe.</div>
+                <div class="architecture-item"><i class="fas fa-check" style="color: var(--accent-emerald);"></i> Pinch gesture recognition algorithm for frame grabbing.</div>
+                <div class="architecture-item"><i class="fas fa-check" style="color: var(--accent-emerald);"></i> Pygame 60 FPS real-time rendering loop with timer and victory state.</div>
+              </div>
+            </div>
+
+            <!-- Tab 2: Simulator -->
+            <div class="project-tab-content" data-tab-content="simulator" style="display: none;">
+              <div class="simulator-container">
+                <div class="puzzle-board">
+                  <div class="puzzle-grid" id="puzzleGrid"></div>
+                  <div class="puzzle-status-text" id="puzzleStatus">Click Shuffle to test the puzzle engine!</div>
+                  <div style="display: flex; gap: 8px;">
+                    <button class="btn btn-secondary btn-sm" id="puzzleShuffleBtn">Shuffle</button>
+                    <button class="btn btn-primary btn-sm" id="puzzleSolveBtn">Auto Solve</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-tech-pills">
+              <span class="tech-tag-pill">Python</span>
+              <span class="tech-tag-pill">OpenCV</span>
+              <span class="tech-tag-pill">MediaPipe</span>
+              <span class="tech-tag-pill">Pygame</span>
+            </div>
+          </div>
+
+          <div class="project-actions-row">
+            <a href="https://github.com/Suraj9297" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+              <i class="fab fa-github"></i> Repository
+            </a>
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--text-muted);">Nov 2025</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skill Radar & Proficiency Matrix -->
+  <section class="skills-radar-section" id="skills">
+    <div class="container">
+      <div class="section-header reveal-on-scroll">
+        <div class="section-pill">
+          <span class="pulse-indicator"></span>
+          SKILL RADAR & METRICS
+        </div>
+        <h2 class="section-title">
+          Technical Domains & <span class="gradient-text">Core Competencies.</span>
+        </h2>
+        <p class="section-desc">
+          Structured breakdown of languages, systems programming, computer vision tools, and backend frameworks.
+        </p>
+      </div>
+
+      <div class="skills-matrix-grid reveal-on-scroll">
+
+        <!-- Domain 1: Languages -->
+        <div class="skill-domain-card">
+          <div class="domain-header">
+            <div class="domain-icon"><i class="fas fa-code"></i></div>
+            <h3 class="domain-title">Languages</h3>
+          </div>
+          <div class="skill-item-row">
+            <div class="skill-name-meta"><span>Python 3 (AI & Scripting)</span><span>92%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 92%;"></div></div>
+          </div>
+          <div class="skill-item-row">
+            <div class="skill-name-meta"><span>JavaScript / TypeScript</span><span>90%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+          </div>
+          <div class="skill-item-row">
+            <div class="skill-name-meta"><span>C & C++ (Algorithms & DSA)</span><span>85%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 85%;"></div></div>
+          </div>
+          <div class="skill-item-row">
+            <div class="skill-name-meta"><span>SQL & Relational Querying</span><span>88%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 88%;"></div></div>
+          </div>
+        </div>
+
+        <!-- Domain 2: Computer Vision & AI -->
+        <div class="skill-domain-card">
+          <div class="domain-header">
+            <div class="domain-icon"><i class="fas fa-eye"></i></div>
+            <h3 class="domain-title">Computer Vision & AI</h3>
+          </div>
+          <div class="skill-item-row">
+            <div class="skill-name-meta"><span>OpenCV & Image Processing</span><span>90%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+          </div>
+          <div class="skill-item-row">
+            <div class="skill-name-meta"><span>Google MediaPipe</span><span>88%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 88%;"></div></div>
+          </div>
+          <div class="skill-item-row">
+            <div class="skill-name-meta"><span>Facial Recognition & Embeddings</span><span>86%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 86%;"></div></div>
+          </div>
+          <div class="skill-item-row">
+            <div class="skill-name-meta"><span>Pygame Game Engine</span><span>82%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 82%;"></div></div>
+          </div>
+        </div>
+
+        <!-- Domain 3: Backend & Databases -->
+        <div class="skill-domain-card">
+          <div class="domain-header">
+            <div class="domain-icon"><i class="fas fa-server"></i></div>
+            <h3 class="domain-title">Backend & Cloud Storage</h3>
+          </div>
+          <div class="skill-item-row">
+            <div class="skill-name-meta"><span>Node.js & Express.js</span><span>92%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 92%;"></div></div>
+          </div>
+          <div class="skill-item-row">
+            <div class="skill-name-meta"><span>Socket.IO & WebSockets</span><span>88%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 88%;"></div></div>
+          </div>
+          <div class="skill-item-row">
+            <div class="skill-name-meta"><span>PostgreSQL & Prisma ORM</span><span>86%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 86%;"></div></div>
+          </div>
+          <div class="skill-item-row">
+            <div class="skill-name-meta"><span>MongoDB Atlas & Multer</span><span>88%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 88%;"></div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Engineering Roadmap Timeline Graph -->
+  <section class="timeline-section" id="timeline">
+    <div class="container">
+      <div class="section-header reveal-on-scroll">
+        <div class="section-pill">
+          <span class="pulse-indicator"></span>
+          DEVELOPER ROADMAP & MILESTONES
+        </div>
+        <h2 class="section-title">
+          Engineering Evolution & <span class="gradient-text">Shipped Systems.</span>
+        </h2>
+        <p class="section-desc">
+          Chronological milestones tracking high-impact projects and technical evolution.
+        </p>
+      </div>
+
+      <div class="timeline-graph reveal-on-scroll">
+
+        <!-- Milestone 1 -->
+        <div class="timeline-node">
+          <div class="timeline-dot"></div>
+          <div class="timeline-meta">
+            <span class="timeline-date">AUG 2026</span>
+            <span class="project-badge-pill">VisionAttend</span>
+          </div>
+          <h3 class="timeline-role">Computer Vision & Attendance Engine</h3>
+          <p class="timeline-desc">
+            Engineered automated facial recognition pipelines for classroom workflows with multi-role dashboards, student authentication, and SQLite persistence.
+          </p>
+        </div>
+
+        <!-- Milestone 2 -->
+        <div class="timeline-node">
+          <div class="timeline-dot"></div>
+          <div class="timeline-meta">
+            <span class="timeline-date">JUL 2026</span>
+            <span class="project-badge-pill">Distributed Storage</span>
+          </div>
+          <h3 class="timeline-role">Cloud-Grade Hierarchical File Storage</h3>
+          <p class="timeline-desc">
+            Architected recursive parent-child folder structures, ownership access tracking, and chunked upload pipelines with Node.js, TypeScript, PostgreSQL, and Prisma ORM.
+          </p>
+        </div>
+
+        <!-- Milestone 3 -->
+        <div class="timeline-node">
+          <div class="timeline-dot"></div>
+          <div class="timeline-meta">
+            <span class="timeline-date">MAR 2026</span>
+            <span class="project-badge-pill">Real-Time Chat</span>
+          </div>
+          <h3 class="timeline-role">Full-Stack Real-Time Messaging Suite</h3>
+          <p class="timeline-desc">
+            Implemented WhatsApp-style bidirectional chat rooms using Socket.IO with typing indicators, online status, media sharing, and MongoDB Atlas persistence.
+          </p>
+        </div>
+
+        <!-- Milestone 4 -->
+        <div class="timeline-node">
+          <div class="timeline-dot"></div>
+          <div class="timeline-meta">
+            <span class="timeline-date">NOV 2025</span>
+            <span class="project-badge-pill">Gesture Puzzle</span>
+          </div>
+          <h3 class="timeline-role">MediaPipe Hand Landmark Interactive Game</h3>
+          <p class="timeline-desc">
+            Created camera-driven puzzle application utilizing Google MediaPipe hand tracking for gesture pinch-to-capture and drag-and-drop piece snapping.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Academics & Certifications Bento -->
+  <section class="academics-section" id="academics">
+    <div class="container">
+      <div class="section-header reveal-on-scroll">
+        <div class="section-pill">
+          <span class="pulse-indicator"></span>
+          ACADEMICS & CERTIFICATES
+        </div>
+        <h2 class="section-title">
+          Academic Track & <span class="gradient-text">Verified Credentials.</span>
+        </h2>
+        <p class="section-desc">
+          Computer science degree, verified certifications, and academic foundations.
+        </p>
+      </div>
+
+      <div class="academics-bento reveal-on-scroll">
+
+        <!-- University Card with CGPA Dial -->
+        <div class="academics-card">
+          <div>
+            <span class="project-badge-pill"><i class="fas fa-university"></i> Bachelor of Technology</span>
+            <h3 style="font-size: 1.8rem; font-weight: 700; color: var(--text-primary); margin: 12px 0 4px 0;">
+              Lovely Professional University
+            </h3>
+            <p style="font-family: 'JetBrains Mono', monospace; font-size: 0.88rem; color: var(--primary);">
+              Computer Science and Engineering � Phagwara, Punjab
+            </p>
+
+            <div class="cgpa-meter-container">
+              <div class="cgpa-dial">
+                <div class="cgpa-dial-inner">7.6</div>
+              </div>
+              <div>
+                <div style="font-weight: 700; font-size: 0.95rem; color: var(--text-primary);">Cumulative CGPA: 7.6 / 10</div>
+                <div style="font-size: 0.8rem; color: var(--text-secondary);">Core in DSA, DBMS, AI & Operating Systems</div>
+              </div>
+            </div>
+
+            <p style="font-size: 0.92rem; color: var(--text-secondary); line-height: 1.6;">
+              Developing hands-on expertise in full-stack architecture, computer vision models, scalable cloud databases, and competitive programming.
+            </p>
+          </div>
+
+          <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; color: var(--text-muted); margin-top: 24px;">
+            Duration: Aug 2025 � Present
+          </div>
+        </div>
+
+        <!-- Schooling & Verified Credentials List -->
+        <div class="academics-card">
+          <div>
+            <span class="project-badge-pill"><i class="fas fa-certificate"></i> Verified Badges</span>
+            
+            <div class="certs-grid">
+              <div class="cert-pill-item">
+                <div>
+                  <div style="font-weight: 600; font-size: 0.85rem; color: var(--text-primary);">Webathon Certificate</div>
+                  <div style="font-size: 0.72rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace;">Hackathon � 2026</div>
+                </div>
+                <i class="fas fa-award" style="color: var(--accent-amber);"></i>
+              </div>
+
+              <div class="cert-pill-item">
+                <div>
+                  <div style="font-weight: 600; font-size: 0.85rem; color: var(--text-primary);">C++ Certificate</div>
+                  <div style="font-size: 0.72rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace;">NeoColab � 2026</div>
+                </div>
+                <i class="fas fa-code" style="color: var(--primary);"></i>
+              </div>
+
+              <div class="cert-pill-item">
+                <div>
+                  <div style="font-weight: 600; font-size: 0.85rem; color: var(--text-primary);">DBMS Certificate</div>
+                  <div style="font-size: 0.72rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace;">Simplilearn � 2026</div>
+                </div>
+                <i class="fas fa-database" style="color: var(--accent-cyan);"></i>
+              </div>
+
+              <div class="cert-pill-item">
+                <div>
+                  <div style="font-weight: 600; font-size: 0.85rem; color: var(--text-primary);">Intro to Artificial Intelligence</div>
+                  <div style="font-size: 0.72rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace;">Infosys � 2026</div>
+                </div>
+                <i class="fas fa-brain" style="color: var(--accent-emerald);"></i>
+              </div>
+
+              <div class="cert-pill-item">
+                <div>
+                  <div style="font-weight: 600; font-size: 0.85rem; color: var(--text-primary);">Time Management Certificate</div>
+                  <div style="font-size: 0.72rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace;">Professional Program � 2025</div>
+                </div>
+                <i class="fas fa-clock" style="color: var(--accent-rose);"></i>
+              </div>
+            </div>
+
+            <div style="margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--card-border); font-size: 0.8rem; color: var(--text-secondary);">
+              <strong>MK Inter College:</strong> 79% (2023-2024)<br/>
+              <strong>MK DAV Public School:</strong> 89% (2021-2022)
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Terminal Console & Contact Section -->
+  <section class="terminal-contact-section" id="terminal">
+    <div class="container">
+      <div class="section-header reveal-on-scroll">
+        <div class="section-pill">
+          <span class="pulse-indicator"></span>
+          DEVELOPER CONSOLE & CONTACT
+        </div>
+        <h2 class="section-title">
+          Connect via <span class="gradient-text">Terminal or Direct Channels.</span>
+        </h2>
+        <p class="section-desc">
+          Type terminal commands below to query information or use the direct contact card to get in touch.
+        </p>
+      </div>
+
+      <div class="contact-console-grid reveal-on-scroll">
+
+        <!-- Interactive Terminal Card -->
+        <div class="terminal-card">
+          <div class="term-top-bar">
+            <div class="term-window-dots">
+              <span class="term-dot term-dot-red"></span>
+              <span class="term-dot term-dot-yellow"></span>
+              <span class="term-dot term-dot-green"></span>
+            </div>
+            <div class="term-title">suraj@portfolio-cli: ~</div>
+            <div style="font-size: 0.68rem; color: var(--accent-cyan); font-family: 'JetBrains Mono', monospace;">BASH 5.2</div>
+          </div>
+
+          <div class="term-body" id="termOutput">
+            <div class="term-line">
+              <span class="term-prompt">suraj@portfolio:~$</span> <span style="color: #ffffff;">help</span>
+            </div>
+            <div class="term-line term-response">
+              <span style="color: var(--accent-cyan);">Welcome to Suraj Kumar Tiwary's Interactive Terminal.</span><br/>
+              Type any command: <span style="color: var(--primary); font-weight: 700;">skills</span>, <span style="color: var(--primary); font-weight: 700;">projects</span>, <span style="color: var(--primary); font-weight: 700;">education</span>, <span style="color: var(--primary); font-weight: 700;">certs</span>, <span style="color: var(--primary); font-weight: 700;">contact</span>, <span style="color: var(--primary); font-weight: 700;">resume</span>, <span style="color: var(--primary); font-weight: 700;">theme</span>, <span style="color: var(--primary); font-weight: 700;">clear</span>
+            </div>
+          </div>
+
+          <form class="term-input-form" id="termForm">
+            <span class="term-prompt">suraj@portfolio:~$</span>
+            <input type="text" class="term-input-field" id="termInput" placeholder="Type command here (e.g. skills, contact)..." autocomplete="off" />
+          </form>
+        </div>
+
+        <!-- Direct Contact Card with Suraj's Photo -->
+        <div class="contact-profile-card">
+          <div>
+            <div class="contact-avatar-header">
+              <div class="avatar-box">
+                <img src="images/suraj-profile.png" alt="Suraj Kumar Tiwary portrait" />
+              </div>
+              <div>
+                <h3 style="font-size: 1.5rem; font-weight: 700; color: var(--text-primary); margin-bottom: 2px;">
+                  Suraj Kumar Tiwary
+                </h3>
+                <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--primary);">
+                  Full Stack & Computer Vision Engineer
+                </div>
+                <div style="display: flex; align-items: center; gap: 6px; font-size: 0.72rem; color: var(--accent-emerald); margin-top: 4px; font-family: 'JetBrains Mono', monospace;">
+                  <span class="status-dot"></span> Available for Software Engineering Roles
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-channel-list">
+              <!-- Email Copy Pill -->
+              <div class="channel-btn" onclick="copyToClipboard('surajtiwari93042@gmail.com', 'Email Address')">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                  <i class="fas fa-envelope" style="color: var(--primary);"></i>
+                  <span>surajtiwari93042@gmail.com</span>
+                </div>
+                <span style="font-size: 0.72rem; color: var(--text-muted);"><i class="fas fa-copy"></i> Copy</span>
+              </div>
+
+              <!-- Phone Copy Pill -->
+              <div class="channel-btn" onclick="copyToClipboard('+919297559463', 'Phone Number')">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                  <i class="fas fa-phone-alt" style="color: var(--accent-cyan);"></i>
+                  <span>+91 9297559463</span>
+                </div>
+                <span style="font-size: 0.72rem; color: var(--text-muted);"><i class="fas fa-copy"></i> Copy</span>
+              </div>
+
+              <!-- LinkedIn -->
+              <a href="https://www.linkedin.com/in/surajtiwary" target="_blank" rel="noopener noreferrer" class="channel-btn">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                  <i class="fab fa-linkedin" style="color: #0077b5;"></i>
+                  <span>linkedin.com/in/surajtiwary</span>
+                </div>
+                <span style="font-size: 0.72rem; color: var(--text-muted);"><i class="fas fa-external-link-alt"></i> Open</span>
+              </a>
+
+              <!-- GitHub -->
+              <a href="https://github.com/Suraj9297" target="_blank" rel="noopener noreferrer" class="channel-btn">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                  <i class="fab fa-github" style="color: var(--text-primary);"></i>
+                  <span>github.com/Suraj9297</span>
+                </div>
+                <span style="font-size: 0.72rem; color: var(--text-muted);"><i class="fas fa-external-link-alt"></i> Open</span>
+              </a>
+            </div>
+          </div>
+
+          <div style="margin-top: 20px; display: flex; gap: 12px;">
+            <button class="btn btn-primary" onclick="window.location.href='mailto:surajtiwari93042@gmail.com'" style="flex: 1;">
+              <i class="fas fa-paper-plane"></i> Send Email
+            </button>
+            <button class="btn btn-secondary open-resume-btn">
+              <i class="fas fa-download"></i> CV
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: gap; gap: 16px;">
+      <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; color: var(--text-secondary);">
+        <span class="brand-badge">SURAJ</span> &copy; 2026 Suraj Kumar Tiwary. All rights reserved.
+      </div>
+      <div style="display: flex; gap: 14px;">
+        <a href="https://github.com/Suraj9297" target="_blank" style="color: var(--text-secondary); font-size: 1rem;"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/surajtiwary" target="_blank" style="color: var(--text-secondary); font-size: 1rem;"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Command Palette Modal (Cmd + K) -->
+  <div class="cmd-palette-backdrop" id="commandPaletteModal">
+    <div class="cmd-palette-box">
+      <div class="cmd-input-header">
+        <i class="fas fa-search" style="color: var(--text-muted);"></i>
+        <input type="text" class="cmd-search-input" id="commandPaletteInput" placeholder="Type a command or jump to section..." />
+        <kbd class="cmd-kbd">ESC</kbd>
+      </div>
+      <div class="cmd-results-list" id="commandPaletteResults">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Resume Viewer Modal -->
+  <div class="cmd-palette-backdrop" id="resumeModal" style="padding-top: 5vh;">
+    <div class="cmd-palette-box" style="max-width: 780px; max-height: 90vh; overflow-y: auto; padding: 28px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+        <div>
+          <h2 style="font-size: 1.6rem; font-weight: 700; color: var(--text-primary);">Curriculum Vitae</h2>
+          <p style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--primary);">Suraj Kumar Tiwary � Full Stack & Computer Vision Engineer</p>
+        </div>
+        <div style="display: flex; gap: 10px;">
+          <button class="btn btn-primary btn-sm" onclick="window.print()"><i class="fas fa-print"></i> Print</button>
+          <button class="btn btn-secondary btn-sm" id="resumeModalClose"><i class="fas fa-times"></i></button>
+        </div>
+      </div>
+
+      <div style="border: 1px solid var(--card-border); border-radius: 14px; padding: 20px; background: var(--bg-secondary); font-size: 0.88rem; line-height: 1.6;">
+        <div style="border-bottom: 1px solid var(--card-border); padding-bottom: 12px; margin-bottom: 14px;">
+          <h3 style="font-size: 1.3rem; font-weight: 700; color: var(--text-primary);">SURAJ KUMAR TIWARY</h3>
+          <p style="color: var(--text-secondary); font-family: 'JetBrains Mono', monospace; font-size: 0.78rem;">
+            Email: surajtiwari93042@gmail.com | Phone: +91 9297559463<br/>
+            LinkedIn: linkedin.com/in/surajtiwary | GitHub: github.com/Suraj9297
+          </p>
+        </div>
+
+        <h4 style="font-family: 'JetBrains Mono', monospace; font-size: 0.82rem; text-transform: uppercase; color: var(--primary); margin-bottom: 6px;">Technical Skills</h4>
+        <p style="margin-bottom: 14px; color: var(--text-secondary);">
+          <strong>Languages:</strong> Python, JavaScript, TypeScript, C, C++<br/>
+          <strong>Technologies:</strong> Node.js, Express.js, Socket.IO, REST APIs, OpenCV, MediaPipe, Prisma, HTML, CSS<br/>
+          <strong>Databases & Tools:</strong> PostgreSQL, MongoDB Atlas, SQLite, Git, GitHub, VS Code, Figma, Pygame, Multer
+        </p>
+
+        <h4 style="font-family: 'JetBrains Mono', monospace; font-size: 0.82rem; text-transform: uppercase; color: var(--primary); margin-bottom: 6px;">Featured Projects</h4>
+        <div style="margin-bottom: 14px;">
+          <p><strong>Vision Attend</strong> (Aug 2026) | <em>Python, OpenCV, Face Recognition, SQLite, JS</em><br/>Face-recognition classroom attendance platform with student & teacher workflows.</p>
+          <p><strong>Distributed File Storage</strong> (July 2026) | <em>Node.js, Express, TypeScript, PostgreSQL, Prisma</em><br/>Cloud-grade hierarchical folder structure and secure file handling pipeline.</p>
+          <p><strong>Real-Time Chatting Web App</strong> (Mar 2026) | <em>Socket.IO, Express, MongoDB Atlas</em><br/>Bidirectional instant messaging with persistent rooms and image uploads.</p>
+          <p><strong>Gesture Puzzle Solver</strong> (Nov 2025) | <em>Python, OpenCV, MediaPipe, Pygame</em><br/>Interactive camera game using hand landmark tracking for pinch-to-capture interactions.</p>
+        </div>
+
+        <h4 style="font-family: 'JetBrains Mono', monospace; font-size: 0.82rem; text-transform: uppercase; color: var(--primary); margin-bottom: 6px;">Education</h4>
+        <p style="color: var(--text-secondary);">
+          <strong>Lovely Professional University:</strong> B.Tech Computer Science (CGPA: 7.6, Aug 2025 - Present)<br/>
+          <strong>MK Inter College:</strong> Higher Secondary (79%, May 2023 - Mar 2024)<br/>
+          <strong>MK DAV Public School:</strong> Secondary (89%, Jun 2021 - Mar 2022)
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-notification" id="toastNotification">
+    <i class="fas fa-check-circle" style="color: var(--accent-emerald);"></i>
+    <span id="toastMessage">Action completed!</span>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/neural-canvas.js"></script>
+  <script src="js/command-palette.js"></script>
+  <script src="js/project-simulators.js"></script>
+  <script src="js/terminal-console.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
